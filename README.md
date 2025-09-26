@@ -11,6 +11,15 @@
 1. **CSV** (`*.csv`) - с помощью библиотеки pandas
 2. **Excel** (`*.xlsx`, `*.xls`) - с помощью библиотек pandas и openpyxl  
 3. **JSON** (`*.json`) - стандартная поддержка
+### Поиск операций по описанию
+
+Добавлена функция поиска операций по строке в описании с использованием регулярных выражений:
+
+```python
+from src.operations.processor import search_operations_by_description
+
+# Поиск операций с словом "перевод" в описании (регистронезависимо)
+result = search_operations_by_description(operations, "перевод")
 
 ### Установка зависимостей
 
